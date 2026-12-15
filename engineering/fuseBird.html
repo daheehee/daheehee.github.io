@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <title>fuseBird</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="base scroll">
+
+    <header-component></header-component>
+
+
+    <h1 class ="fade_in_animation header engineering project"> fuseBird</h1>
+    <div class="fade_in_animation imageflex"> 
+        <img class ="project_img" src="../assets/fusebird.jpg"></img>
+        <p class="p_light">A multipurpose high current, low voltage testing stand with multiple sensing peripherals. <br><br> Used for various different in-house tests, including fuse testing, fuse thermal characterization, and current sensing tests. </p>
+    </div>
+
+    <!-- hardware -->
+    <h2 class ="header engineering project fade_in_animation">Hardware</h2>
+    <div class="fade_in_animation imageflex"> 
+        <div class="caption"> 
+            <img src="../assets/hardware_architecture.jpeg">
+        </div>
+    </div>
+    <div class="fade_in_animation imageflex"> 
+        <div class="caption" style="width:300px"> 
+            <img src="../assets/fuse_housing.jpeg">
+            <p>creating fuse housing to test flight conditions of fuse within the testing chamber and grabbing thermal data.</p>
+        </div>
+        <div class="caption" style="width:300px"> 
+            <img src="../assets/wire_harnes.jpeg">
+            <p>Wire harnessing for power supplies.</p>
+        </div>
+    </div>
+    
+        <!-- software -->
+    <h2 class ="header engineering project fade_in_animation">Software</h2>
+    <div class="fade_in_animation imageflex center"> 
+        <img class ="project_img"  src="../assets/software_architecture.jpeg"></img>
+        <p class="p_light" style="width:500px">Software allowed users to input information to set the power supplies, the temperature of the thermal chamber, and what sensors are being used through a GUI.
+        ​<br><br> 
+        There are two modes: conditional and time based. Conditional will ask users to set a sensor as the condition and the system will watch that sensors until it hits the threshold, setting the system to another setting. This will repeat until time ends. Time sets the setting based on timestamped data from the user. 
+        ​<br><br> 
+        The software uses threads to ensure parallel communication to all components of the hardware. 
+        ​<br><br> 
+        All data is uploaded to the cloud where is can be interpreted visually in Grafana. </p>
+    </div>
+    <div class="fade_in_animation imageflex" style=" margin-bottom:10%"> 
+        <div class="caption" style="width:1000px;"> 
+            <img src="../assets/grafana.avif">
+        </div>
+    </div>
+    
+    
+
+    
+  
+
+
+
+
+<script src="code.js">
+
+</script>
+<script src="../boxvis-master/debugcss.js"></script>
+</body>
+</html>
