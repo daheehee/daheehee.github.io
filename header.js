@@ -15,8 +15,8 @@ class Header extends HTMLElement {
       
           <a href="/engineering.html"><p class="logo fade_in_animation">engineering</p> </a>
           <a href="/work.html"><p class="logo fade_in_animation">work</p> </a>
-          <a href="about.html"><p class="logo fade_in_animation">about</p> </a>
-          <a href="contact.html"><p class="logo fade_in_animation">contact</p> </a>
+          <a href="/about.html"><p class="logo fade_in_animation">about</p> </a>
+          <a href="/contact.html"><p class="logo fade_in_animation">contact</p> </a>
       </div>
     `;
   }

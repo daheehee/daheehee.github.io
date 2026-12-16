@@ -11,6 +11,9 @@
   margin-bottom: 30px;
 }
 
+p {
+  margin:0px
+}
 
  a {
   text-decoration: none;
@@ -26,12 +29,6 @@
   width: 365px;
   overflow: hidden;
   display: block;
-}
-
-.star_wireframe_vid{
-  margin-top: -50px;
-  margin-left: -260px;
-  height: 500px;   /* Prevents it from getting too large */
 }
 
 .plain-link {
@@ -155,12 +152,16 @@
 .imageflex { 
   display: flex; 
   justify-content: center;  
+  align-items: start;    
   margin-top:20px
+}
+
+.imageflex * { 
+  margin:10px
 }
 
 
 .imageflex.center { 
-  display: flex; 
   align-items: center;    
 }
 
@@ -212,6 +213,10 @@ h1.header.engineering.project{
   text-align: center;
   margin-top: 7%;
   font-size: 10vh;
+}
+
+.last{
+  margin-bottom:10%;
 }
 
 .caption {
