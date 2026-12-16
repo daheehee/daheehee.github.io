@@ -8,7 +8,7 @@ class Header extends HTMLElement {
       <link rel="stylesheet" href="/style.css">
 
         <div class="header_links" >
-          <a href="/index.html"><div class="overlap-container" style="text-align: left" >
+          <a href="/"><div class="overlap-container" style="text-align: left" >
               <p class="logo">daheek</p> 
               <p class="blur logo" style="opacity: 1;"">daheek</p>
           </div></a>
