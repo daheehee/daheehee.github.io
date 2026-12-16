@@ -215,9 +215,6 @@ h1.header.engineering.project{
   font-size: 10vh;
 }
 
-.last{
-  margin-bottom:100px;
-}
 
 .caption {
   margin:2%;
@@ -351,4 +348,9 @@ h1.header.engineering.project{
   width: 100px;
   height: 100px;
   background-color: #3498db;
+}
+
+
+.last{
+  margin-bottom:100px;
 }
