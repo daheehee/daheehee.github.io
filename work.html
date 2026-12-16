@@ -7,10 +7,60 @@
   <title>work</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="base">
+<body class="base scroll">
 
     <header-component></header-component>
 
+    <h1 class ="header engineering fade_in_animation" style="margin-left:400px;">CREATIVE WORK</h1>
+    <div class="float-wrap">          <!-- floating drift (CSS animation) -->
+      <div class="drop-wrap">         <!-- drop-in + centering (CSS animation) -->
+        <img id ="navimg" src="assets/star render.png">
+      </div>
+    </div>
+  
+
+    <a  href="https://www.instagram.com/reels/DbmZIZ4sg8g/"><div class="imageflex fade_in_animation creative_work left"> 
+          <img src="assets/samsara-poster.jpg" style="width:400px;">
+          <div><h4>Samsara Hotel(2026)</h4> <p class="small">Projections Engineer</p></div>
+    </div></a>
+
+    <a  href="https://www.instagram.com/port_pourri/"><div class="imageflex fade_in_animation creative_work right" > 
+          <div><h4>Port Pourri (2026)</h4> <p class="small">Graphic Designer, Social Media Manager</p></div>
+          <img src="assets/port-pourri-poster.png" style="width:400px;">
+    </div></a>
+
+    <a  href="https://www.instagram.com/p/Dc1Rsz8kRfJ/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA%3D%3D&avpt=MzRlODBiNWFlZA%3D%3D"><div class="imageflex fade_in_animation creative_work left" > 
+          <img src="assets/moonchild-poster.jpg" style="width:400px;">
+          <div><h4>Moonchild (2026)</h4> <p class="small">Projections Engineer</p></div>
+    </div></a>
+
+    <a  href="https://www.instagram.com/p/DWekxcCDy5J/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA%3D%3D&avpt=MzRlODBiNWFlZA%3D%3D"><div class="imageflex fade_in_animation creative_work right" > 
+          <div><h4>Cabaret (2026)</h4> <p class="small">Director</p></div>
+          <img src="assets/cabaret-poster.png" style="width:400px;">
+    </div></a>
+
+    <a  href="https://www.instagram.com/p/DJxeC1eSANJ/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="><div class="imageflex fade_in_animation creative_work left" > 
+          <img src="assets/matilda-poster.jpg" style="width:400px;">
+          <div> <h4>MATILDA (2025)</h4> <p class="small">Assistant Director, Technical Director,
+Scenic Designer</p></div>
+    </div></a>
+
+    <a  href="https://www.instagram.com/p/DGu6vKgRRRs/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA%3D%3D&avpt=MzRlODBiNWFlZA%3D%3D"><div class="imageflex fade_in_animation creative_work right" > 
+          <div><h4>Three States of Matter (2024)</h4><p class="small">Stage Manager</p></div>
+          <img src="assets/three-states-poster.jpg" style="width:400px;">
+    </div></a>
+
+
+    <a  href="https://stanfordaatp.weebly.com/man-of-god.html"><div class="imageflex fade_in_animation creative_work left" > 
+      <img src="assets/man-of-god-poster.jpeg" style="width:400px;">
+          <div><h4>Man of God (2024)</h4> <p class="small">Stage Manager</p></div>
+    </div></a>
+
+    <a  href="https://www.youtube.com/watch?v=WYexUU8KsXE"><div class="imageflex fade_in_animation creative_work right" > 
+          <div><h4>Huppet(2024)</h4> <p class="small">Stage Manager</p> </div>
+          <img src="assets/huppet-poster.jpg" style="width:400px;">
+    </div></a>
+    
   
 
 
@@ -19,6 +69,24 @@
 <script src="header.js">
 
 </script>
-<!-- <script src="boxvis-master/debugcss.js"></script> -->
+<script>
+const navimg = document.getElementById("navimg");
+let ticking = false;
+
+function scrollRotate() {
+  navimg.style.transform = `rotate(${window.scrollY / 10}deg)`;
+  ticking = false;
+}
+
+window.addEventListener("scroll", () => {
+  if (!ticking) {
+    requestAnimationFrame(scrollRotate);
+    ticking = true;
+  }
+}, { passive: true });
+
+scrollRotate();
+</script>
+<script src="boxvis-master/debugcss.js"></script>
 </body>
 </html>

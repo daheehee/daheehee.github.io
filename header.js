@@ -7,8 +7,8 @@ class Header extends HTMLElement {
     this.innerHTML = `
       <link rel="stylesheet" href="/style.css">
 
-        <div class="header_links">
-          <a href="/home.html"><div class="overlap-container" style="text-align: left">
+        <div class="header_links" >
+          <a href="/home.html"><div class="overlap-container" style="text-align: left" >
               <p class="logo">daheek</p> 
               <p class="blur logo" style="opacity: 1;"">daheek</p>
           </div></a>
